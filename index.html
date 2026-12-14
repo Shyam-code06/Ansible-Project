@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Ansible | Shyam Kachhadiya</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        /* Navbar */
+        header {
+            background: #232f3e;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #ff7043;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #ff7043;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: #fff;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+            color: #232f3e;
+        }
+
+        .hero h1 span {
+            color: #ee542c;
+        }
+
+        .hero p {
+            color: #666;
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #ee542c;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #d94220;
+        }
+
+        /* Main Content */
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .heading h2 {
+            color: #232f3e;
+            margin-bottom: 10px;
+        }
+
+        .heading p {
+            color: #777;
+        }
+
+        /* Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px #0001;
+        }
+
+        .card h3 {
+            color: #e85b35;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* Code Section */
+        .code-section {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+
+        .code-section h2 {
+            margin-bottom: 15px;
+            color: #232f3e;
+        }
+
+        pre {
+            background: #232f3e;
+            color: #8ee89e;
+            padding: 20px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* About */
+        .about {
+            background: #fff;
+            padding: 35px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .about h2 {
+            color: #232f3e;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            background: #232f3e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        footer span {
+            color: #ff7043;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .container {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>Learn Ansible</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#topics">Topics</a>
+            <a href="#commands">Commands</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <h1>Learn <span>Ansible</span> Easily</h1>
+
+        <p>
+            Learn Ansible Automation from Basic to Practical
+            with Simple Examples.
+        </p>
+
+        <a href="#topics" class="btn">Start Learning</a>
+    </section>
+
+    <!-- Topics -->
+    <section class="container" id="topics">
+
+        <div class="heading">
+            <h2>Basic Ansible Topics</h2>
+            <p>Start your Ansible learning journey</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>01. Introduction</h3>
+                <p>
+                    What is Ansible? Why do we use Ansible?
+                    Learn its features and advantages.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>02. Installation</h3>
+                <p>
+                    Learn how to install Ansible on Ubuntu
+                    and configure the environment.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>03. Inventory</h3>
+                <p>
+                    Understand inventory files, hosts,
+                    groups and IP addresses.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>04. Ansible Commands</h3>
+                <p>
+                    Learn basic commands such as ping,
+                    ad-hoc commands and ansible --version.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>05. Playbooks</h3>
+                <p>
+                    Learn YAML syntax and create your
+                    first Ansible playbook.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>06. Variables</h3>
+                <p>
+                    Understand variables and how to
+                    use them inside playbooks.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>07. Loops</h3>
+                <p>
+                    Execute the same task multiple times
+                    using loops.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>08. Handlers</h3>
+                <p>
+                    Learn how handlers work with
+                    notify and restart services.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>09. Roles</h3>
+                <p>
+                    Organize playbooks into reusable
+                    directories using Ansible roles.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Commands -->
+        <div class="code-section" id="commands">
+            <h2>Basic Ansible Commands</h2>
+
+            <pre>
+# Check Ansible version
+ansible --version
+
+# Test connection
+ansible all -m ping
+
+# Check inventory
+ansible-inventory --list -i inventory
+
+# Execute command on hosts
+ansible all -a "uptime"
+
+# Run playbook
+ansible-playbook playbook.yml
+            </pre>
+        </div>
+
+        <!-- Playbook Example -->
+        <div class="code-section">
+            <h2>My First Ansible Playbook</h2>
+
+            <pre>
+---
+- name: My First Playbook
+  hosts: all
+  become: yes
+
+  tasks:
+    - name: Install Nginx
+      apt:
+        name: nginx
+        state: present
+
+    - name: Start Nginx
+      service:
+        name: nginx
+        state: started
+            </pre>
+        </div>
+
+        <!-- About -->
+        <div class="about" id="about">
+            <h2>About Me</h2>
+
+            <p>
+                Hi, I am <b>Shyam Kachhadiya</b>,
+                a Computer Engineering Student
+                interested in DevOps and Cloud Computing.
+
+                <br><br>
+
+                This website is created to learn and
+                practice Ansible Automation.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 <span>Shyam Kachhadiya</span> |
+            Computer Engineering | DevOps & Cloud
+        </p>
+    </footer>
+
+</body>
+</html>
